@@ -72,7 +72,7 @@ mcp = FastMCP(
     dependencies=[
         "clickhouse-connect",
         "python-dotenv",
-        "pip-system-certs",
+        # "pip-system-certs",
         "chdb",
     ],
 )
